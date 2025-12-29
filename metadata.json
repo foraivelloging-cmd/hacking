@@ -1,0 +1,7 @@
+{
+  "name": "NEO-TERMINAL: Cyber-Hacker Hub",
+  "description": "A high-tech hacking-styled dashboard featuring a matrix background, interactive terminal, real-time system monitoring simulations, and an AI Netrunner assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
